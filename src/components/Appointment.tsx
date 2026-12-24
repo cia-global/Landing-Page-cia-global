@@ -124,7 +124,10 @@ export default function Appointment() {
   '2026-11-02',
   '2026-11-16',
   '2026-12-08',
-  '2026-12-25',         
+  '2026-12-25',
+  '2026-12-26',
+  '2027-01-01',   
+  '2027-01-02',      
 ];
 
   // Mantener actualizada la hora para ocultar horarios que vencen con el formulario abierto.
